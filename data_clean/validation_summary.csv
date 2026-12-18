@@ -1,0 +1,14 @@
+test_id,test_name,test_type,issues,rounding_only,result
+V01,Completeness: 38 provinces per year x category,reconciliation,0,0,PASS
+V02,PBN + PBS + PR = Total per province,reconciliation,70,70,PASS (rounding)
+V03,Sum of provinces = INDONESIA row,reconciliation,12,12,PASS (rounding)
+V04,2024 identical across editions 2024 & 2025,reconciliation,0,0,PASS
+V05,Monthly Jan-Dec sum = annual total in monthly table,reconciliation,245,242,FAIL
+V06,Monthly-table annual = annual-table production,reconciliation,1,1,PASS (rounding)
+V07,Reported productivity = production / TM area (0.5%),reconciliation,2,0,FAIL
+V08,TBM + TM + TTM = total area,reconciliation,109,109,PASS (rounding)
+V09,CPO/TBS extraction rate 18-26% (unit check),reconciliation,0,0,PASS
+V10,No negatives; Tableau dataset rebuilds SQL totals,reconciliation,3,3,PASS (rounding)
+V11,YoY production change > 30%,anomaly,8,0,FLAG
+V12,"Productivity outside 1,500-6,000 kg/ha",anomaly,11,0,FLAG
+V13,Monthly value <20% or >200% of own average,anomaly,3,0,FLAG

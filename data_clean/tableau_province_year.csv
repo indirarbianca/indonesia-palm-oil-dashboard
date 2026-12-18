@@ -1,0 +1,343 @@
+year,prov_no,province,island,region_2023,producer_category,data_note,tbm_ha,tm_ha,ttm_ha,total_area_ha,production_ton
+2023,1,Aceh,Sumatera,Aceh,Government Estate (PBN),reported,2441.0,26848.0,2351.0,31639.0,85829.0
+2023,2,Sumatera Utara,Sumatera,Sumatera Utara,Government Estate (PBN),reported,26940.0,272751.0,20533.0,320225.0,1310739.0
+2023,3,Sumatera Barat,Sumatera,Sumatera Barat,Government Estate (PBN),reported,0,8403.0,0,8403.0,33207.0
+2023,4,Riau,Sumatera,Riau,Government Estate (PBN),reported,1899.0,71194.0,2447.0,75540.0,381442.0
+2023,5,Jambi,Sumatera,Jambi,Government Estate (PBN),reported,0,28648.0,0,28648.0,94356.0
+2023,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Government Estate (PBN),reported,510.0,23586.0,1001.0,25097.0,83851.0
+2023,7,Bengkulu,Sumatera,Bengkulu,Government Estate (PBN),reported,0,519.0,0,519.0,2158.0
+2023,8,Lampung,Sumatera,Lampung,Government Estate (PBN),reported,0,7601.0,0,7601.0,28982.0
+2023,9,Bangka Belitung,Sumatera,Bangka Belitung,Government Estate (PBN),reported,0,0,0,0,0
+2023,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Government Estate (PBN),reported,0,0,0,0,0
+2023,11,DKI Jakarta,Jawa,DKI Jakarta,Government Estate (PBN),reported,0,0,0,0,0
+2023,12,Jawa Barat,Jawa,Jawa Barat,Government Estate (PBN),reported,22.0,10570.0,0,10591.0,36786.0
+2023,13,Jawa Tengah,Jawa,Jawa Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2023,14,D I Yogyakarta,Jawa,D I Yogyakarta,Government Estate (PBN),reported,0,0,0,0,0
+2023,15,Jawa Timur,Jawa,Jawa Timur,Government Estate (PBN),reported,0,0,0,0,0
+2023,16,Banten,Jawa,Banten,Government Estate (PBN),reported,0,9432.0,58.0,9490.0,30286.0
+2023,17,Bali,Bali & Nusa Tenggara,Bali,Government Estate (PBN),reported,0,0,0,0,0
+2023,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Government Estate (PBN),reported,0,0,0,0,0
+2023,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Government Estate (PBN),reported,0,0,0,0,0
+2023,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Government Estate (PBN),reported,2277.0,14240.0,11331.0,27848.0,42642.0
+2023,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2023,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Government Estate (PBN),reported,0,5377.0,0,5377.0,14515.0
+2023,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Government Estate (PBN),reported,1995.0,8541.0,5220.0,15756.0,26446.0
+2023,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Government Estate (PBN),reported,0,0,0,0,0
+2023,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Government Estate (PBN),reported,0,0,0,0,0
+2023,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2023,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Government Estate (PBN),reported,2642.0,6057.0,1190.0,9889.0,24290.0
+2023,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Government Estate (PBN),reported,0,923.0,390.0,1314.0,1688.0
+2023,29,Gorontalo,Sulawesi,Gorontalo,Government Estate (PBN),reported,0,0,0,0,0
+2023,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Government Estate (PBN),reported,0,0,0,0,0
+2023,31,Maluku,Maluku,Maluku,Government Estate (PBN),reported,0,0,0,0,0
+2023,32,Maluku Utara,Maluku,Maluku Utara,Government Estate (PBN),reported,0,0,0,0,0
+2023,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Government Estate (PBN),reported,0,0,0,0,0
+2023,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Government Estate (PBN),in parent province,,,,,
+2023,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2023,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),in parent province,,,,,
+2023,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),in parent province,,,,,
+2023,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),in parent province,,,,,
+2023,1,Aceh,Sumatera,Aceh,Private Estate (PBS),reported,22960.0,146610.0,6837.0,176407.0,495804.0
+2023,2,Sumatera Utara,Sumatera,Sumatera Utara,Private Estate (PBS),reported,49163.0,467880.0,17762.0,534804.0,1929106.0
+2023,3,Sumatera Barat,Sumatera,Sumatera Barat,Private Estate (PBS),reported,20352.0,156667.0,891.0,177911.0,636709.0
+2023,4,Riau,Sumatera,Riau,Private Estate (PBS),reported,180382.0,847135.0,9965.0,1037482.0,3580748.0
+2023,5,Jambi,Sumatera,Jambi,Private Estate (PBS),reported,26020.0,239254.0,12522.0,277796.0,829691.0
+2023,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Private Estate (PBS),reported,53443.0,607718.0,5994.0,667155.0,2251668.0
+2023,7,Bengkulu,Sumatera,Bengkulu,Private Estate (PBS),reported,10680.0,86241.0,779.0,97700.0,315517.0
+2023,8,Lampung,Sumatera,Lampung,Private Estate (PBS),reported,3171.0,69518.0,6032.0,78721.0,223609.0
+2023,9,Bangka Belitung,Sumatera,Bangka Belitung,Private Estate (PBS),reported,13818.0,145342.0,456.0,159616.0,674254.0
+2023,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Private Estate (PBS),reported,591.0,5698.0,125.0,6413.0,18876.0
+2023,11,DKI Jakarta,Jawa,DKI Jakarta,Private Estate (PBS),reported,0,0,0,0,0
+2023,12,Jawa Barat,Jawa,Jawa Barat,Private Estate (PBS),reported,0,4287.0,0,4287.0,7208.0
+2023,13,Jawa Tengah,Jawa,Jawa Tengah,Private Estate (PBS),reported,0,0,0,0,0
+2023,14,D I Yogyakarta,Jawa,D I Yogyakarta,Private Estate (PBS),reported,0,0,0,0,0
+2023,15,Jawa Timur,Jawa,Jawa Timur,Private Estate (PBS),reported,0,0,0,0,0
+2023,16,Banten,Jawa,Banten,Private Estate (PBS),reported,36.0,1551.0,772.0,2359.0,1952.0
+2023,17,Bali,Bali & Nusa Tenggara,Bali,Private Estate (PBS),reported,0,0,0,0,0
+2023,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Private Estate (PBS),reported,0,0,0,0,0
+2023,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Private Estate (PBS),reported,0,0,0,0,0
+2023,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Private Estate (PBS),reported,122692.0,1269360.0,55967.0,1448019.0,3995549.0
+2023,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Private Estate (PBS),reported,160581.0,1569818.0,42510.0,1772908.0,7428907.0
+2023,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Private Estate (PBS),reported,49880.0,304252.0,438.0,354570.0,1041053.0
+2023,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Private Estate (PBS),reported,170696.0,1083787.0,566.0,1255049.0,3425253.0
+2023,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Private Estate (PBS),reported,8012.0,168066.0,19940.0,196018.0,540276.0
+2023,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Private Estate (PBS),reported,0,0,0,0,0
+2023,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Private Estate (PBS),reported,7536.0,76185.0,933.0,84654.0,256832.0
+2023,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Private Estate (PBS),reported,503.0,1223.0,0,1726.0,4072.0
+2023,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Private Estate (PBS),reported,1541.0,44915.0,833.0,47288.0,65801.0
+2023,29,Gorontalo,Sulawesi,Gorontalo,Private Estate (PBS),reported,0,7954.0,0,7954.0,14091.0
+2023,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Private Estate (PBS),reported,4035.0,34793.0,0,38828.0,133964.0
+2023,31,Maluku,Maluku,Maluku,Private Estate (PBS),reported,158.0,9184.0,0,9342.0,20494.0
+2023,32,Maluku Utara,Maluku,Maluku Utara,Private Estate (PBS),reported,0,5555.0,0,5555.0,24461.0
+2023,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Private Estate (PBS),reported,11900.0,36698.0,0,48598.0,69095.0
+2023,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Private Estate (PBS),in parent province,,,,,
+2023,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,7689.0,115384.0,26.0,123098.0,678648.0
+2023,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),in parent province,,,,,
+2023,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),in parent province,,,,,
+2023,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),in parent province,,,,,
+2023,1,Aceh,Sumatera,Aceh,Smallholder (PR),reported,65736.0,176053.0,21522.0,263311.0,474895.0
+2023,2,Sumatera Utara,Sumatera,Sumatera Utara,Smallholder (PR),reported,80835.0,410127.0,6235.0,497197.0,1766698.0
+2023,3,Sumatera Barat,Sumatera,Sumatera Barat,Smallholder (PR),reported,25682.0,203842.0,24438.0,253962.0,699935.0
+2023,4,Riau,Sumatera,Riau,Smallholder (PR),reported,547801.0,1652580.0,88205.0,2288586.0,5260275.0
+2023,5,Jambi,Sumatera,Jambi,Smallholder (PR),reported,119727.0,432298.0,93681.0,645706.0,1290112.0
+2023,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Smallholder (PR),reported,105446.0,423509.0,19884.0,548838.0,1794678.0
+2023,7,Bengkulu,Sumatera,Bengkulu,Smallholder (PR),reported,41042.0,268693.0,10475.0,320210.0,998545.0
+2023,8,Lampung,Sumatera,Lampung,Smallholder (PR),reported,15597.0,89934.0,5602.0,111134.0,209309.0
+2023,9,Bangka Belitung,Sumatera,Bangka Belitung,Smallholder (PR),reported,29279.0,65304.0,1518.0,96102.0,216329.0
+2023,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Smallholder (PR),reported,559.0,675.0,79.0,1313.0,1430.0
+2023,11,DKI Jakarta,Jawa,DKI Jakarta,Smallholder (PR),reported,0,0,0,0,0
+2023,12,Jawa Barat,Jawa,Jawa Barat,Smallholder (PR),reported,67.0,233.0,2.0,301.0,431.0
+2023,13,Jawa Tengah,Jawa,Jawa Tengah,Smallholder (PR),reported,0,0,0,0,0
+2023,14,D I Yogyakarta,Jawa,D I Yogyakarta,Smallholder (PR),reported,0,0,0,0,0
+2023,15,Jawa Timur,Jawa,Jawa Timur,Smallholder (PR),reported,0,0,0,0,0
+2023,16,Banten,Jawa,Banten,Smallholder (PR),reported,1203.0,3542.0,1933.0,6678.0,3038.0
+2023,17,Bali,Bali & Nusa Tenggara,Bali,Smallholder (PR),reported,0,0,0,0,0
+2023,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Smallholder (PR),reported,0,0,0,0,0
+2023,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Smallholder (PR),reported,0,0,0,0,0
+2023,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Smallholder (PR),reported,128496.0,482908.0,46141.0,657545.0,1162553.0
+2023,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Smallholder (PR),reported,91824.0,299644.0,6624.0,398093.0,1037765.0
+2023,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Smallholder (PR),reported,20012.0,88164.0,2612.0,110788.0,273532.0
+2023,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Smallholder (PR),reported,52541.0,163727.0,3877.0,220145.0,401355.0
+2023,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Smallholder (PR),reported,12299.0,29312.0,77.0,41688.0,78201.0
+2023,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Smallholder (PR),reported,0,0,0,0,0
+2023,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Smallholder (PR),reported,13152.0,41213.0,1839.0,56204.0,143723.0
+2023,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Smallholder (PR),reported,15618.0,24952.0,2525.0,43095.0,104591.0
+2023,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Smallholder (PR),reported,9141.0,4030.0,17.0,13188.0,7794.0
+2023,29,Gorontalo,Sulawesi,Gorontalo,Smallholder (PR),reported,1167.0,2682.0,763.0,4612.0,13355.0
+2023,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Smallholder (PR),reported,25933.0,74745.0,7766.0,108444.0,240874.0
+2023,31,Maluku,Maluku,Maluku,Smallholder (PR),reported,12.0,349.0,492.0,853.0,426.0
+2023,32,Maluku Utara,Maluku,Maluku Utara,Smallholder (PR),reported,0,0,0,0,0
+2023,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Smallholder (PR),reported,5935.0,21018.0,434.0,27387.0,20406.0
+2023,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Smallholder (PR),in parent province,,,,,
+2023,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,1008.0,10651.0,9479.0,21138.0,23194.0
+2023,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),in parent province,,,,,
+2023,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),in parent province,,,,,
+2023,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),in parent province,,,,,
+2024,1,Aceh,Sumatera,Aceh,Government Estate (PBN),reported,2129.0,27870.0,1043.0,31043.0,96415.0
+2024,2,Sumatera Utara,Sumatera,Sumatera Utara,Government Estate (PBN),reported,37437.0,239006.0,14420.0,290863.0,1264746.0
+2024,3,Sumatera Barat,Sumatera,Sumatera Barat,Government Estate (PBN),reported,0,7115.0,0,7115.0,26517.0
+2024,4,Riau,Sumatera,Riau,Government Estate (PBN),reported,3998.0,70259.0,605.0,74862.0,358906.0
+2024,5,Jambi,Sumatera,Jambi,Government Estate (PBN),reported,0,24795.0,0,24795.0,82831.0
+2024,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Government Estate (PBN),reported,3072.0,31093.0,446.0,34611.0,84251.0
+2024,7,Bengkulu,Sumatera,Bengkulu,Government Estate (PBN),reported,0,519.0,0,519.0,1811.0
+2024,8,Lampung,Sumatera,Lampung,Government Estate (PBN),reported,0,7601.0,2707.0,10308.0,19617.0
+2024,9,Bangka Belitung,Sumatera,Bangka Belitung,Government Estate (PBN),reported,0,0,0,0,0
+2024,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Government Estate (PBN),reported,0,0,0,0,0
+2024,11,DKI Jakarta,Jawa,DKI Jakarta,Government Estate (PBN),reported,0,0,0,0,0
+2024,12,Jawa Barat,Jawa,Jawa Barat,Government Estate (PBN),reported,0,11254.0,0,11254.0,40512.0
+2024,13,Jawa Tengah,Jawa,Jawa Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2024,14,D I Yogyakarta,Jawa,D I Yogyakarta,Government Estate (PBN),reported,0,0,0,0,0
+2024,15,Jawa Timur,Jawa,Jawa Timur,Government Estate (PBN),reported,0,0,0,0,0
+2024,16,Banten,Jawa,Banten,Government Estate (PBN),reported,0,9170.0,801.0,9972.0,27587.0
+2024,17,Bali,Bali & Nusa Tenggara,Bali,Government Estate (PBN),reported,0,0,0,0,0
+2024,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Government Estate (PBN),reported,0,0,0,0,0
+2024,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Government Estate (PBN),reported,0,0,0,0,0
+2024,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Government Estate (PBN),reported,2236.0,14385.0,10845.0,27465.0,40762.0
+2024,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2024,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Government Estate (PBN),reported,3453.0,5994.0,437.0,9884.0,13695.0
+2024,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Government Estate (PBN),reported,2642.0,6556.0,6480.0,15679.0,21672.0
+2024,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Government Estate (PBN),reported,0,0,0,0,0
+2024,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Government Estate (PBN),reported,0,0,0,0,0
+2024,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2024,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Government Estate (PBN),reported,1129.0,7570.0,1190.0,9889.0,25035.0
+2024,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Government Estate (PBN),reported,0,923.0,390.0,1314.0,1603.0
+2024,29,Gorontalo,Sulawesi,Gorontalo,Government Estate (PBN),reported,0,0,0,0,0
+2024,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Government Estate (PBN),reported,0,0,0,0,0
+2024,31,Maluku,Maluku,Maluku,Government Estate (PBN),reported,0,0,0,0,0
+2024,32,Maluku Utara,Maluku,Maluku Utara,Government Estate (PBN),reported,0,0,0,0,0
+2024,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Government Estate (PBN),reported,0,0,0,0,0
+2024,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Government Estate (PBN),reported,0,0,0,0,0
+2024,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2024,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2024,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2024,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2025,1,Aceh,Sumatera,Aceh,Government Estate (PBN),reported,2573.0,26198.0,2701.0,31472.0,87976.0
+2025,2,Sumatera Utara,Sumatera,Sumatera Utara,Government Estate (PBN),reported,33919.0,241771.0,15350.0,291040.0,1281473.0
+2025,3,Sumatera Barat,Sumatera,Sumatera Barat,Government Estate (PBN),reported,0,7109.0,0,7109.0,29172.0
+2025,4,Riau,Sumatera,Riau,Government Estate (PBN),reported,4177.0,69846.0,803.0,74826.0,373684.0
+2025,5,Jambi,Sumatera,Jambi,Government Estate (PBN),reported,0,24795.0,0,24795.0,82505.0
+2025,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Government Estate (PBN),reported,3134.0,30621.0,1932.0,35688.0,83421.0
+2025,7,Bengkulu,Sumatera,Bengkulu,Government Estate (PBN),reported,0,519.0,0,519.0,1882.0
+2025,8,Lampung,Sumatera,Lampung,Government Estate (PBN),reported,0,7238.0,2133.0,9371.0,31589.0
+2025,9,Bangka Belitung,Sumatera,Bangka Belitung,Government Estate (PBN),reported,0,0,0,0,0
+2025,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Government Estate (PBN),reported,0,0,0,0,0
+2025,11,DKI Jakarta,Jawa,DKI Jakarta,Government Estate (PBN),reported,0,0,0,0,0
+2025,12,Jawa Barat,Jawa,Jawa Barat,Government Estate (PBN),reported,0,11254.0,0,11254.0,40745.0
+2025,13,Jawa Tengah,Jawa,Jawa Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2025,14,D I Yogyakarta,Jawa,D I Yogyakarta,Government Estate (PBN),reported,0,0,0,0,0
+2025,15,Jawa Timur,Jawa,Jawa Timur,Government Estate (PBN),reported,0,0,0,0,0
+2025,16,Banten,Jawa,Banten,Government Estate (PBN),reported,0,9170.0,801.0,9972.0,28622.0
+2025,17,Bali,Bali & Nusa Tenggara,Bali,Government Estate (PBN),reported,0,0,0,0,0
+2025,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Government Estate (PBN),reported,0,0,0,0,0
+2025,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Government Estate (PBN),reported,0,0,0,0,0
+2025,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Government Estate (PBN),reported,2041.0,13880.0,10779.0,26700.0,35400.0
+2025,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2025,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Government Estate (PBN),reported,3854.0,5574.0,1342.0,10770.0,14733.0
+2025,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Government Estate (PBN),reported,2699.0,4895.0,7809.0,15404.0,15683.0
+2025,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Government Estate (PBN),reported,0,0,0,0,0
+2025,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Government Estate (PBN),reported,0,0,0,0,0
+2025,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Government Estate (PBN),reported,0,0,0,0,0
+2025,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Government Estate (PBN),reported,721.0,7781.0,1190.0,9692.0,28196.0
+2025,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Government Estate (PBN),reported,0,923.0,391.0,1314.0,1825.0
+2025,29,Gorontalo,Sulawesi,Gorontalo,Government Estate (PBN),reported,0,0,0,0,0
+2025,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Government Estate (PBN),reported,0,0,0,0,0
+2025,31,Maluku,Maluku,Maluku,Government Estate (PBN),reported,0,0,0,0,0
+2025,32,Maluku Utara,Maluku,Maluku Utara,Government Estate (PBN),reported,0,0,0,0,0
+2025,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Government Estate (PBN),reported,0,0,0,0,0
+2025,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Government Estate (PBN),reported,0,0,0,0,0
+2025,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2025,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2025,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2025,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Government Estate (PBN),reported,0,0,0,0,0
+2024,1,Aceh,Sumatera,Aceh,Private Estate (PBS),reported,30794.0,146033.0,7189.0,184016.0,488163.0
+2024,2,Sumatera Utara,Sumatera,Sumatera Utara,Private Estate (PBS),reported,55520.0,492213.0,12086.0,559818.0,2040766.0
+2024,3,Sumatera Barat,Sumatera,Sumatera Barat,Private Estate (PBS),reported,27906.0,151736.0,1096.0,180738.0,670077.0
+2024,4,Riau,Sumatera,Riau,Private Estate (PBS),reported,221861.0,764207.0,13698.0,999766.0,3201082.0
+2024,5,Jambi,Sumatera,Jambi,Private Estate (PBS),reported,52700.0,214982.0,8383.0,276065.0,673078.0
+2024,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Private Estate (PBS),reported,58070.0,624538.0,4757.0,687364.0,2058990.0
+2024,7,Bengkulu,Sumatera,Bengkulu,Private Estate (PBS),reported,11483.0,82339.0,1954.0,95777.0,259191.0
+2024,8,Lampung,Sumatera,Lampung,Private Estate (PBS),reported,3400.0,66248.0,0,69648.0,156891.0
+2024,9,Bangka Belitung,Sumatera,Bangka Belitung,Private Estate (PBS),reported,13396.0,147738.0,12.0,161146.0,630621.0
+2024,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Private Estate (PBS),reported,80.0,6109.0,0,6189.0,22974.0
+2024,11,DKI Jakarta,Jawa,DKI Jakarta,Private Estate (PBS),reported,0,0,0,0,0
+2024,12,Jawa Barat,Jawa,Jawa Barat,Private Estate (PBS),reported,0,4259.0,0,4259.0,5809.0
+2024,13,Jawa Tengah,Jawa,Jawa Tengah,Private Estate (PBS),reported,0,0,0,0,0
+2024,14,D I Yogyakarta,Jawa,D I Yogyakarta,Private Estate (PBS),reported,0,0,0,0,0
+2024,15,Jawa Timur,Jawa,Jawa Timur,Private Estate (PBS),reported,0,0,0,0,0
+2024,16,Banten,Jawa,Banten,Private Estate (PBS),reported,0,1551.0,0,1551.0,2047.0
+2024,17,Bali,Bali & Nusa Tenggara,Bali,Private Estate (PBS),reported,0,0,0,0,0
+2024,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Private Estate (PBS),reported,0,0,0,0,0
+2024,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Private Estate (PBS),reported,0,0,0,0,0
+2024,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Private Estate (PBS),reported,121942.0,1251391.0,102482.0,1475815.0,3659067.0
+2024,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Private Estate (PBS),reported,184810.0,1475542.0,83229.0,1743581.0,6362165.0
+2024,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Private Estate (PBS),reported,53520.0,303161.0,127.0,356808.0,958134.0
+2024,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Private Estate (PBS),reported,204168.0,987375.0,10102.0,1201645.0,3458023.0
+2024,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Private Estate (PBS),reported,3428.0,176509.0,11902.0,191839.0,532078.0
+2024,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Private Estate (PBS),reported,0,0,0,0,0
+2024,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Private Estate (PBS),reported,8746.0,75547.0,1215.0,85508.0,239797.0
+2024,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Private Estate (PBS),reported,171.0,1355.0,0,1526.0,3274.0
+2024,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Private Estate (PBS),reported,1828.0,46949.0,26.0,48803.0,56167.0
+2024,29,Gorontalo,Sulawesi,Gorontalo,Private Estate (PBS),reported,0,6283.0,0,6283.0,12238.0
+2024,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Private Estate (PBS),reported,4278.0,33800.0,0,38078.0,125608.0
+2024,31,Maluku,Maluku,Maluku,Private Estate (PBS),reported,0,9342.0,0,9342.0,22051.0
+2024,32,Maluku Utara,Maluku,Maluku Utara,Private Estate (PBS),reported,0,5555.0,0,5555.0,20139.0
+2024,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Private Estate (PBS),reported,14184.0,15077.0,0,29261.0,25169.0
+2024,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Private Estate (PBS),reported,4136.0,24630.0,0,28766.0,38236.0
+2024,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,8603.0,19072.0,0,27675.0,117934.0
+2024,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,127.0,94073.0,0,94200.0,474848.0
+2024,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,0,6423.0,0,6423.0,44928.0
+2024,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,0,0,0,0,0
+2025,1,Aceh,Sumatera,Aceh,Private Estate (PBS),reported,33936.0,139623.0,13772.0,187330.0,469176.0
+2025,2,Sumatera Utara,Sumatera,Sumatera Utara,Private Estate (PBS),reported,62185.0,509496.0,10071.0,581752.0,2126395.0
+2025,3,Sumatera Barat,Sumatera,Sumatera Barat,Private Estate (PBS),reported,32334.0,148738.0,78.0,181150.0,706022.0
+2025,4,Riau,Sumatera,Riau,Private Estate (PBS),reported,105258.0,884780.0,20578.0,1010616.0,3588816.0
+2025,5,Jambi,Sumatera,Jambi,Private Estate (PBS),reported,33278.0,198699.0,9299.0,241276.0,629096.0
+2025,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Private Estate (PBS),reported,57951.0,628948.0,8672.0,695572.0,2057200.0
+2025,7,Bengkulu,Sumatera,Bengkulu,Private Estate (PBS),reported,18549.0,74299.0,243.0,93091.0,246373.0
+2025,8,Lampung,Sumatera,Lampung,Private Estate (PBS),reported,7558.0,66647.0,1208.0,75413.0,156712.0
+2025,9,Bangka Belitung,Sumatera,Bangka Belitung,Private Estate (PBS),reported,18976.0,145960.0,60.0,164996.0,649263.0
+2025,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Private Estate (PBS),reported,1088.0,6109.0,0,7197.0,25419.0
+2025,11,DKI Jakarta,Jawa,DKI Jakarta,Private Estate (PBS),reported,0,0,0,0,0
+2025,12,Jawa Barat,Jawa,Jawa Barat,Private Estate (PBS),reported,0,3868.0,0,3868.0,5468.0
+2025,13,Jawa Tengah,Jawa,Jawa Tengah,Private Estate (PBS),reported,0,0,0,0,0
+2025,14,D I Yogyakarta,Jawa,D I Yogyakarta,Private Estate (PBS),reported,0,0,0,0,0
+2025,15,Jawa Timur,Jawa,Jawa Timur,Private Estate (PBS),reported,0,0,0,0,0
+2025,16,Banten,Jawa,Banten,Private Estate (PBS),reported,0,1240.0,0,1240.0,2262.0
+2025,17,Bali,Bali & Nusa Tenggara,Bali,Private Estate (PBS),reported,0,0,0,0,0
+2025,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Private Estate (PBS),reported,0,0,0,0,0
+2025,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Private Estate (PBS),reported,0,0,0,0,0
+2025,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Private Estate (PBS),reported,95582.0,1233745.0,104052.0,1433379.0,3832227.0
+2025,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Private Estate (PBS),reported,160651.0,1482388.0,74488.0,1717528.0,6437307.0
+2025,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Private Estate (PBS),reported,54836.0,309653.0,127.0,364616.0,967790.0
+2025,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Private Estate (PBS),reported,147352.0,990054.0,35186.0,1172592.0,3665881.0
+2025,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Private Estate (PBS),reported,7827.0,179587.0,2909.0,190323.0,567133.0
+2025,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Private Estate (PBS),reported,0,0,0,0,0
+2025,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Private Estate (PBS),reported,10737.0,68813.0,1204.0,80753.0,223548.0
+2025,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Private Estate (PBS),reported,552.0,1321.0,0,1873.0,3658.0
+2025,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Private Estate (PBS),reported,1622.0,47148.0,0,48770.0,70594.0
+2025,29,Gorontalo,Sulawesi,Gorontalo,Private Estate (PBS),reported,0,10111.0,0,10111.0,20035.0
+2025,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Private Estate (PBS),reported,4278.0,33801.0,0,38079.0,154602.0
+2025,31,Maluku,Maluku,Maluku,Private Estate (PBS),reported,0,9543.0,0,9543.0,24571.0
+2025,32,Maluku Utara,Maluku,Maluku Utara,Private Estate (PBS),reported,0,5555.0,0,5555.0,20095.0
+2025,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Private Estate (PBS),reported,19311.0,14594.0,3045.0,36950.0,34117.0
+2025,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Private Estate (PBS),reported,7521.0,21617.0,0,29138.0,35327.0
+2025,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,4103.0,23880.0,0,27983.0,126265.0
+2025,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,2266.0,92845.0,0,95111.0,465020.0
+2025,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,827.0,6395.0,0,7221.0,44322.0
+2025,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Private Estate (PBS),reported,0,0,0,0,0
+2024,1,Aceh,Sumatera,Aceh,Smallholder (PR),reported,68694.0,178346.0,21149.0,268189.0,508134.0
+2024,2,Sumatera Utara,Sumatera,Sumatera Utara,Smallholder (PR),reported,81468.0,413045.0,6179.0,500691.0,1814512.0
+2024,3,Sumatera Barat,Sumatera,Sumatera Barat,Smallholder (PR),reported,25728.0,207326.0,23872.0,256926.0,714043.0
+2024,4,Riau,Sumatera,Riau,Smallholder (PR),reported,451161.0,1758091.0,87544.0,2296796.0,5576113.0
+2024,5,Jambi,Sumatera,Jambi,Smallholder (PR),reported,118204.0,445179.0,92210.0,655592.0,1358063.0
+2024,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Smallholder (PR),reported,115953.0,427239.0,20057.0,563249.0,1824146.0
+2024,7,Bengkulu,Sumatera,Bengkulu,Smallholder (PR),reported,39620.0,287850.0,5451.0,332921.0,1037164.0
+2024,8,Lampung,Sumatera,Lampung,Smallholder (PR),reported,15470.0,89408.0,6526.0,111404.0,198730.0
+2024,9,Bangka Belitung,Sumatera,Bangka Belitung,Smallholder (PR),reported,31629.0,70279.0,2191.0,104099.0,229617.0
+2024,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Smallholder (PR),reported,345.0,584.0,82.0,1011.0,1212.0
+2024,11,DKI Jakarta,Jawa,DKI Jakarta,Smallholder (PR),reported,0,0,0,0,0
+2024,12,Jawa Barat,Jawa,Jawa Barat,Smallholder (PR),reported,88.0,251.0,3.0,342.0,433.0
+2024,13,Jawa Tengah,Jawa,Jawa Tengah,Smallholder (PR),reported,0,0,0,0,0
+2024,14,D I Yogyakarta,Jawa,D I Yogyakarta,Smallholder (PR),reported,0,0,0,0,0
+2024,15,Jawa Timur,Jawa,Jawa Timur,Smallholder (PR),reported,0,0,0,0,0
+2024,16,Banten,Jawa,Banten,Smallholder (PR),reported,1203.0,3542.0,1933.0,6678.0,3203.0
+2024,17,Bali,Bali & Nusa Tenggara,Bali,Smallholder (PR),reported,0,0,0,0,0
+2024,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Smallholder (PR),reported,0,0,0,0,0
+2024,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Smallholder (PR),reported,0,0,0,0,0
+2024,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Smallholder (PR),reported,155004.0,509893.0,41460.0,706356.0,1258715.0
+2024,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Smallholder (PR),reported,76769.0,310330.0,16402.0,403502.0,1095978.0
+2024,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Smallholder (PR),reported,21516.0,89055.0,2937.0,113507.0,283253.0
+2024,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Smallholder (PR),reported,47964.0,172409.0,3796.0,224169.0,425491.0
+2024,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Smallholder (PR),reported,12689.0,29502.0,73.0,42264.0,79063.0
+2024,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Smallholder (PR),reported,0,0,0,0,0
+2024,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Smallholder (PR),reported,13402.0,41230.0,1839.0,56470.0,144398.0
+2024,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Smallholder (PR),reported,17715.0,26979.0,2767.0,47462.0,105191.0
+2024,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Smallholder (PR),reported,13677.0,7577.0,142.0,21396.0,17696.0
+2024,29,Gorontalo,Sulawesi,Gorontalo,Smallholder (PR),reported,1548.0,2846.0,766.0,5160.0,10589.0
+2024,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Smallholder (PR),reported,25399.0,75382.0,7731.0,108512.0,241071.0
+2024,31,Maluku,Maluku,Maluku,Smallholder (PR),reported,8.0,328.0,466.0,802.0,279.0
+2024,32,Maluku Utara,Maluku,Maluku Utara,Smallholder (PR),reported,0,0,0,0,0
+2024,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Smallholder (PR),reported,5928.0,17859.0,0,23787.0,15207.0
+2024,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Smallholder (PR),reported,7.0,3160.0,434.0,3600.0,5199.0
+2024,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,0,5017.0,9479.0,14496.0,12618.0
+2024,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,1008.0,2623.0,0,3631.0,7523.0
+2024,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,0,3011.0,0,3011.0,3054.0
+2024,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,0,0,0,0,0
+2025,1,Aceh,Sumatera,Aceh,Smallholder (PR),reported,68840.0,181369.0,25458.0,275666.0,494746.0
+2025,2,Sumatera Utara,Sumatera,Sumatera Utara,Smallholder (PR),reported,81031.0,412423.0,5503.0,498956.0,1820010.0
+2025,3,Sumatera Barat,Sumatera,Sumatera Barat,Smallholder (PR),reported,26509.0,234362.0,17971.0,278841.0,986305.0
+2025,4,Riau,Sumatera,Riau,Smallholder (PR),reported,419947.0,1742603.0,91871.0,2254421.0,5540091.0
+2025,5,Jambi,Sumatera,Jambi,Smallholder (PR),reported,121593.0,452276.0,91401.0,665270.0,1373402.0
+2025,6,Sumatera Selatan,Sumatera,Sumatera Selatan,Smallholder (PR),reported,129665.0,446205.0,20264.0,596134.0,1861277.0
+2025,7,Bengkulu,Sumatera,Bengkulu,Smallholder (PR),reported,42785.0,290827.0,5380.0,338992.0,1039165.0
+2025,8,Lampung,Sumatera,Lampung,Smallholder (PR),reported,17151.0,92163.0,5413.0,114727.0,249632.0
+2025,9,Bangka Belitung,Sumatera,Bangka Belitung,Smallholder (PR),reported,39806.0,87786.0,2427.0,130019.0,306562.0
+2025,10,Kepulauan Riau,Sumatera,Kepulauan Riau,Smallholder (PR),reported,344.0,584.0,82.0,1010.0,1212.0
+2025,11,DKI Jakarta,Jawa,DKI Jakarta,Smallholder (PR),reported,0,0,0,0,0
+2025,12,Jawa Barat,Jawa,Jawa Barat,Smallholder (PR),reported,83.0,229.0,14.0,326.0,427.0
+2025,13,Jawa Tengah,Jawa,Jawa Tengah,Smallholder (PR),reported,0,0,0,0,0
+2025,14,D I Yogyakarta,Jawa,D I Yogyakarta,Smallholder (PR),reported,0,0,0,0,0
+2025,15,Jawa Timur,Jawa,Jawa Timur,Smallholder (PR),reported,0,0,0,0,0
+2025,16,Banten,Jawa,Banten,Smallholder (PR),reported,1166.0,3594.0,1933.0,6693.0,3493.0
+2025,17,Bali,Bali & Nusa Tenggara,Bali,Smallholder (PR),reported,0,0,0,0,0
+2025,18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat,Smallholder (PR),reported,0,0,0,0,0
+2025,19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur,Smallholder (PR),reported,0,0,0,0,0
+2025,20,Kalimantan Barat,Kalimantan,Kalimantan Barat,Smallholder (PR),reported,150559.0,616184.0,46724.0,813467.0,1432215.0
+2025,21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah,Smallholder (PR),reported,87292.0,329684.0,5856.0,422832.0,1082671.0
+2025,22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan,Smallholder (PR),reported,26770.0,90175.0,2862.0,119807.0,294957.0
+2025,23,Kalimantan Timur,Kalimantan,Kalimantan Timur,Smallholder (PR),reported,49313.0,180229.0,3766.0,233309.0,589251.0
+2025,24,Kalimantan Utara,Kalimantan,Kalimantan Utara,Smallholder (PR),reported,13243.0,29619.0,73.0,42936.0,84397.0
+2025,25,Sulawesi Utara,Sulawesi,Sulawesi Utara,Smallholder (PR),reported,0,0,0,0,0
+2025,26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah,Smallholder (PR),reported,13689.0,41943.0,1888.0,57520.0,142755.0
+2025,27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan,Smallholder (PR),reported,17929.0,29422.0,1764.0,49115.0,120234.0
+2025,28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara,Smallholder (PR),reported,14170.0,11467.0,142.0,25778.0,23664.0
+2025,29,Gorontalo,Sulawesi,Gorontalo,Smallholder (PR),reported,1548.0,3284.0,328.0,5160.0,4110.0
+2025,30,Sulawesi Barat,Sulawesi,Sulawesi Barat,Smallholder (PR),reported,28168.0,75649.0,6617.0,110434.0,248928.0
+2025,31,Maluku,Maluku,Maluku,Smallholder (PR),reported,6.0,348.0,58.0,412.0,277.0
+2025,32,Maluku Utara,Maluku,Maluku Utara,Smallholder (PR),reported,0,0,0,0,0
+2025,33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya),Smallholder (PR),reported,2548.0,12723.0,5329.0,20600.0,17528.0
+2025,34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya),Smallholder (PR),reported,7.0,3160.0,434.0,3600.0,4515.0
+2025,35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,0,5017.0,9479.0,14496.0,12621.0
+2025,36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,1008.0,2623.0,0,3631.0,7523.0
+2025,37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,0,3011.0,0,3011.0,3054.0
+2025,38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)",Smallholder (PR),reported,0,0,0,0,0

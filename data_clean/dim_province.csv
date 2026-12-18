@@ -1,0 +1,39 @@
+prov_no,province,island,region_2023
+1,Aceh,Sumatera,Aceh
+2,Sumatera Utara,Sumatera,Sumatera Utara
+3,Sumatera Barat,Sumatera,Sumatera Barat
+4,Riau,Sumatera,Riau
+5,Jambi,Sumatera,Jambi
+6,Sumatera Selatan,Sumatera,Sumatera Selatan
+7,Bengkulu,Sumatera,Bengkulu
+8,Lampung,Sumatera,Lampung
+9,Bangka Belitung,Sumatera,Bangka Belitung
+10,Kepulauan Riau,Sumatera,Kepulauan Riau
+11,DKI Jakarta,Jawa,DKI Jakarta
+12,Jawa Barat,Jawa,Jawa Barat
+13,Jawa Tengah,Jawa,Jawa Tengah
+14,D I Yogyakarta,Jawa,D I Yogyakarta
+15,Jawa Timur,Jawa,Jawa Timur
+16,Banten,Jawa,Banten
+17,Bali,Bali & Nusa Tenggara,Bali
+18,Nusa Tenggara Barat,Bali & Nusa Tenggara,Nusa Tenggara Barat
+19,Nusa Tenggara Timur,Bali & Nusa Tenggara,Nusa Tenggara Timur
+20,Kalimantan Barat,Kalimantan,Kalimantan Barat
+21,Kalimantan Tengah,Kalimantan,Kalimantan Tengah
+22,Kalimantan Selatan,Kalimantan,Kalimantan Selatan
+23,Kalimantan Timur,Kalimantan,Kalimantan Timur
+24,Kalimantan Utara,Kalimantan,Kalimantan Utara
+25,Sulawesi Utara,Sulawesi,Sulawesi Utara
+26,Sulawesi Tengah,Sulawesi,Sulawesi Tengah
+27,Sulawesi Selatan,Sulawesi,Sulawesi Selatan
+28,Sulawesi Tenggara,Sulawesi,Sulawesi Tenggara
+29,Gorontalo,Sulawesi,Gorontalo
+30,Sulawesi Barat,Sulawesi,Sulawesi Barat
+31,Maluku,Maluku,Maluku
+32,Maluku Utara,Maluku,Maluku Utara
+33,Papua Barat,Papua,Papua Barat (incl. Papua Barat Daya)
+34,Papua Barat Daya,Papua,Papua Barat (incl. Papua Barat Daya)
+35,Papua,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)"
+36,Papua Selatan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)"
+37,Papua Tengah,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)"
+38,Papua Pegunungan,Papua,"Papua (incl. Selatan, Tengah, Pegunungan)"
