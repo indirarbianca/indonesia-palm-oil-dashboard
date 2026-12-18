@@ -1,0 +1,7 @@
+*.pdf
+*.db
+*.sqbpro
+~$*
+__pycache__/
+docs/tahap*.md
+docs/career_assets.md
